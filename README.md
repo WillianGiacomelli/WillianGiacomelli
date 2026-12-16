@@ -1,60 +1,52 @@
-<h1>👋Welcome to my Github profile.</h1>
+# Hi, I'm Willian 👋
 
-<h2>
-  About me
-</h2>
+**Full-stack developer who builds AI products end to end, from architecture to the app stores.**
 
-<p>
-Hi, I'm Willian! A tech enthusiast and dedicated problem solver. Nowadays, I´m working as a Full-Stack Developer at IATec and in the middle of my second graduation.
+I work as a Full-Stack Developer at IATec and build my own products at [Kedalion Tech](https://kedalion.tech). I design APIs, build web and mobile apps, and run them in production.
 
-I love diving into new challenges and continuously expanding my skill set!
-</p>
+## 🚀 What I've been building
 
-## 💻 Tech Stack
+### [NutrigenAI](https://nutrigenai.com.br)
+AI nutrition platform built around Brazilian food, live on the [App Store](https://apps.apple.com/br/app/nutrigenai/id6767260686), [Google Play](https://play.google.com/store/apps/details?id=com.nutrigenai.app) and the web.
+- Personalized meal plans, an AI assistant and food recognition from photos
+- RAG over Brazilian food composition tables, background jobs and per-call AI cost tracking
+- In-app subscriptions and web checkout
+- 2,000+ test files and separate dev, staging and production environments
 
-My focus is on full-stack web development, and I work with various technologies, including:
+`NestJS` `Prisma` `MySQL` `Redis/BullMQ` `Qdrant` `LangChain` `Gemini` `React Native/Expo` `Next.js`
 
-- **Front-end**: HTML, CSS, JavaScript, Angular, React, Bootstrap, Tailwind CSS
-- **Back-end**: .Net Core, ASP Net, Node.js, Express, Next.js
-- **Database**: MySQL, SQL Server, MongoDB
-- **Version Control**: Git, GitHub, GitLab
-- **Testing**: xUnit, Jest, Jasmine
+### [InovaHub 3D](https://inovahub3d.com.br)
+Online store and management system for a 3D printing business: inventory, pricing, orders, production, finance and AI-assisted print planning.
 
-## ⭐ GitHub Stats
-<div align="center">
-  <a href="https://github.com/WillianGiacomelli">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=WillianGiacomelli&show_icons=true&theme=react&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WillianGiacomelli&layout=compact&langs_count=7&theme=react"/>
-</div>
+`Next.js` `NestJS` `PostgreSQL` `Prisma` `Python` `Docker` `Turborepo`
 
----
-<br>
+> These products live in private repositories. I'm happy to walk through the architecture and decisions.
+
+## 💻 Tech stack
+
+- **Languages:** TypeScript, JavaScript, C#, Python
+- **Back-end:** NestJS, Node.js, Express, .NET, ASP.NET
+- **Front-end:** React, Next.js, Angular, Tailwind CSS
+- **Mobile:** React Native, Expo
+- **AI:** Google Gemini, LangChain, RAG, Qdrant, MCP
+- **Data:** PostgreSQL, MySQL, SQL Server, MongoDB, Redis
+- **DevOps:** Docker, GitHub Actions, Traefik, Cloudflare
+- **Testing:** Jest, xUnit, Jasmine
+
+## 🤖 How I work with AI
+
+I use Claude Code daily with specialized agents, custom skills and an MCP server I built to control 3D slicers. Architecture, review and quality remain my responsibility.
+
+## 🎓 Education
+
+Degree in Systems Analysis and Development, Instituto Infnet
+
+## 📫 Let's talk
+
+[LinkedIn](https://www.linkedin.com/in/williangiacomelli/) · [contato@kedalion.tech](mailto:contato@kedalion.tech)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/output/pacman-contribution-graph.svg">
 </picture>
-
-<br>
-
-## Connect with Me
-
-Let's connect and collaborate! Find me on the platforms below:
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/williangiacomelli/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/WillianGiacomelli" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:your.email@example.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <!-- Adicione mais links, se desejar, como Twitter, Portfolio, etc. -->
-</div>
-
-<p align="center">Feel free to reach out for projects, ideas, or just a chat about tech!</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4039a8&height=120&section=footer"/>
