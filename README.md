@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/banner-dark.svg"><img alt="Willian Giacomelli. Full-stack developer building AI products, from architecture to the app stores" src="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/banner-light.svg" width="100%"></picture>
 
-[Kedalion Tech](https://kedalion.tech) · [LinkedIn](https://www.linkedin.com/in/williangiacomelli/) · [contato@kedalion.tech](mailto:contato@kedalion.tech)
+[Portfolio](https://williangiacomelli.dev.br) · [Kedalion Tech](https://kedalion.tech) · [LinkedIn](https://www.linkedin.com/in/williangiacomelli/) · [contato@kedalion.tech](mailto:contato@kedalion.tech)
 
 I work as a Full-Stack Developer at IATec and build my own products at Kedalion Tech.
 
