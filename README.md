@@ -1,28 +1,23 @@
-# Hi, I'm Willian 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/banner-dark.svg"><img alt="Willian Giacomelli. Full-stack developer building AI products, from architecture to the app stores" src="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/banner-light.svg" width="100%"></picture>
 
-**Full-stack developer who builds AI products end to end, from architecture to the app stores.**
+[Kedalion Tech](https://kedalion.tech) · [LinkedIn](https://www.linkedin.com/in/williangiacomelli/) · [contato@kedalion.tech](mailto:contato@kedalion.tech)
 
-I work as a Full-Stack Developer at IATec and build my own products at [Kedalion Tech](https://kedalion.tech). I design APIs, build web and mobile apps, and run them in production.
+I work as a Full-Stack Developer at IATec and build my own products at Kedalion Tech.
 
-## 🚀 What I've been building
+## What I've been building
 
-### [NutrigenAI](https://nutrigenai.com.br)
-AI nutrition platform built around Brazilian food, live on the [App Store](https://apps.apple.com/br/app/nutrigenai/id6767260686), [Google Play](https://play.google.com/store/apps/details?id=com.nutrigenai.app) and the web.
-- Personalized meal plans, an AI assistant and food recognition from photos
-- RAG over Brazilian food composition tables, background jobs and per-call AI cost tracking
-- In-app subscriptions and web checkout
-- 2,000+ test files and separate dev, staging and production environments
+<p>
+<a href="https://nutrigenai.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/nutrigenai-dark.svg"><img alt="NutrigenAI: AI nutrition platform built around Brazilian food. NestJS, Expo, Gemini, Qdrant" src="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/nutrigenai-light.svg" width="372"></picture></a>&nbsp;
+<a href="https://inovahub3d.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/inovahub3d-dark.svg"><img alt="InovaHub 3D: online store and management system for a 3D printing business. Next.js, NestJS, PostgreSQL, Python" src="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/master/assets/inovahub3d-light.svg" width="372"></picture></a>
+</p>
 
-`NestJS` `Prisma` `MySQL` `Redis/BullMQ` `Qdrant` `LangChain` `Gemini` `React Native/Expo` `Next.js`
+**NutrigenAI:** [App Store](https://apps.apple.com/br/app/nutrigenai/id6767260686) · [Google Play](https://play.google.com/store/apps/details?id=com.nutrigenai.app) · [Web](https://nutrigenai.com.br)<br>Meal plans, food recognition from photos, RAG over Brazilian food tables and 2,000+ test files.
 
-### [InovaHub 3D](https://inovahub3d.com.br)
-Online store and management system for a 3D printing business: inventory, pricing, orders, production, finance and AI-assisted print planning.
+**InovaHub 3D:** [Website](https://inovahub3d.com.br)<br>Inventory, pricing, orders, production, finance and AI-assisted print planning.
 
-`Next.js` `NestJS` `PostgreSQL` `Prisma` `Python` `Docker` `Turborepo`
+These products live in private repositories. I'm happy to walk through the architecture and decisions.
 
-> These products live in private repositories. I'm happy to walk through the architecture and decisions.
-
-## 💻 Tech stack
+## Tech stack
 
 - **Languages:** TypeScript, JavaScript, C#, Python
 - **Back-end:** NestJS, Node.js, Express, .NET, ASP.NET
@@ -33,17 +28,13 @@ Online store and management system for a 3D printing business: inventory, pricin
 - **DevOps:** Docker, GitHub Actions, Traefik, Cloudflare
 - **Testing:** Jest, xUnit, Jasmine
 
-## 🤖 How I work with AI
+## How I work with AI
 
-I use Claude Code daily with specialized agents, custom skills and an MCP server I built to control 3D slicers. Architecture, review and quality remain my responsibility.
+I use Claude Code daily with specialized agents, custom skills and an MCP server I built to control 3D slicers; architecture, review and quality remain my responsibility.
 
-## 🎓 Education
+## Education
 
 Degree in Systems Analysis and Development, Instituto Infnet
-
-## 📫 Let's talk
-
-[LinkedIn](https://www.linkedin.com/in/williangiacomelli/) · [contato@kedalion.tech](mailto:contato@kedalion.tech)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianGiacomelli/WillianGiacomelli/output/pacman-contribution-graph-dark.svg">
